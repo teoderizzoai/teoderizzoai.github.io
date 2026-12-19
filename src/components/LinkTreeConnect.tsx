@@ -1,4 +1,4 @@
-import { Button } from "@/components/ui/button";
+﻿import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { ExternalLink, Link, ArrowRight, Sparkles, Globe, Share2 } from "lucide-react";
 
@@ -14,7 +14,7 @@ const LinkTreeConnect = ({
   showTitle?: boolean;
 }) => {
   // The main link tree URL that contains all social links
-  const linkTreeUrl = "https://links.matteoderizzo.site";
+  const linkTreeUrl = "https://matteo-leaf-links.vercel.app";
   
   // Different variants for different use cases throughout the site
   switch (variant) {
